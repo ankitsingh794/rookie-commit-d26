@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "worker.py", line 184, in dispatch
+    payload = decode_frame(buf)
+ValueError: invalid magic header 326edb318be8 (expected 0x404)
+Note: Raw dump payload -> Tk9PQiBEb24ndCBjaGVhdCAhISE=

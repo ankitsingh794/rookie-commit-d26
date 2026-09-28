@@ -1,0 +1,7 @@
+{
+  "env": "earth-1610",
+  "primary_token": "Tk9PQiBEb24ndCBjaGVhdCAhISE=",
+  "fallback_hex": "4e4f4f4220446f6e277420636865617420212121",
+  "decoy_seed": "cd62c6945fb3dcd8",
+  "rotated": true
+}
