@@ -1,7 +1,4 @@
 {
-  "active_tag": "MILES",
-  "legacy_tags": ["GHOST_65", "BROOKLYN_42", "SPIDER_1610", "HOBIE_138"],
-  "signed_blob": "Tk9PQiBEb24ndCBjaGVhdCAhISE=",
-  "override_hash": "9f82b1c4",
-  "note": "Primary tag synced with README.md"
+  "active_tag": "BROOKLYN_42",
+  "note": "Subway graffiti override"
 }
