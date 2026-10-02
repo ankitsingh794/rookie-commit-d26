@@ -1,0 +1,160 @@
+[2026-10-08 00:00:00] DEBUG [BROOKLYN/auth] decoy_blob=469121adbee6af9db55b [CRC_FAIL]
+[2026-10-08 00:03:17] WARN  [BROOKLYN/cron] heartbeat ack latency=14ms
+[2026-10-08 00:06:34] AUDIT [BROOKLYN/auth] decoy_blob=469121adbee6af9db55b [CRC_FAIL]
+[2026-10-08 00:09:51] TRACE [BROOKLYN/net] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 00:12:08] INFO  [BROOKLYN/kernel] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 00:15:25] AUDIT [BROOKLYN/sync] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 00:18:42] AUDIT [BROOKLYN/auth] skipping deprecated legacy hook
+[2026-10-08 00:21:59] AUDIT [BROOKLYN/cron] skipping deprecated legacy hook
+[2026-10-08 00:24:16] INFO  [BROOKLYN/net] checksum mismatch on chunk 251 -> fallback 4e4f4f4220446f6e
+[2026-10-08 00:27:33] WARN  [BROOKLYN/cron] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 00:30:50] AUDIT [BROOKLYN/cron] decoy_blob=469121adbee6af9db55b [CRC_FAIL]
+[2026-10-08 00:33:07] TRACE [BROOKLYN/auth] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 01:36:24] WARN  [BROOKLYN/net] checksum mismatch on chunk 251 -> fallback 4e4f4f4220446f6e
+[2026-10-08 01:39:41] AUDIT [BROOKLYN/net] garbage collector freed 412 pages
+[2026-10-08 01:42:58] TRACE [BROOKLYN/auth] skipping deprecated legacy hook
+[2026-10-08 01:45:15] WARN  [BROOKLYN/worker] skipping deprecated legacy hook
+[2026-10-08 01:48:32] AUDIT [BROOKLYN/sync] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 01:51:49] TRACE [BROOKLYN/net] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 01:54:06] AUDIT [BROOKLYN/auth] rotated ephemeral session salt
+[2026-10-08 01:57:23] AUDIT [BROOKLYN/kernel] decoy_blob=469121adbee6af9db55b [CRC_FAIL]
+[2026-10-08 01:00:40] INFO  [BROOKLYN/sync] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 01:03:57] WARN  [BROOKLYN/daemon] decoy_blob=469121adbee6af9db55b [CRC_FAIL]
+[2026-10-08 01:06:14] WARN  [BROOKLYN/cron] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 01:09:31] DEBUG [BROOKLYN/worker] skipping deprecated legacy hook
+[2026-10-08 02:12:48] DEBUG [BROOKLYN/auth] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 02:15:05] AUDIT [BROOKLYN/cron] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 02:18:22] DEBUG [BROOKLYN/sync] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 02:21:39] INFO  [BROOKLYN/daemon] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 02:24:56] TRACE [BROOKLYN/cache] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 02:27:13] INFO  [BROOKLYN/daemon] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 02:30:30] INFO  [BROOKLYN/cron] garbage collector freed 412 pages
+[2026-10-08 02:33:47] WARN  [BROOKLYN/cache] skipping deprecated legacy hook
+[2026-10-08 02:36:04] TRACE [BROOKLYN/net] decoy_blob=469121adbee6af9db55b [CRC_FAIL]
+[2026-10-08 02:39:21] DEBUG [BROOKLYN/cache] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 02:42:38] INFO  [BROOKLYN/sync] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 02:45:55] TRACE [BROOKLYN/net] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 03:48:12] WARN  [BROOKLYN/daemon] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 03:51:29] TRACE [BROOKLYN/sync] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 03:54:46] INFO  [BROOKLYN/cache] garbage collector freed 412 pages
+[2026-10-08 03:57:03] TRACE [BROOKLYN/net] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 03:00:20] TRACE [BROOKLYN/net] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 03:03:37] INFO  [BROOKLYN/daemon] skipping deprecated legacy hook
+[2026-10-02 04:20:00] AUDIT [BROOKLYN/tag] ActiveTag=MILES Fallback=GHOST_65
+[2026-10-08 03:09:11] INFO  [BROOKLYN/auth] garbage collector freed 412 pages
+[2026-10-08 03:12:28] DEBUG [BROOKLYN/auth] heartbeat ack latency=14ms
+[2026-10-08 03:15:45] DEBUG [BROOKLYN/auth] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 03:18:02] TRACE [BROOKLYN/cron] skipping deprecated legacy hook
+[2026-10-08 03:21:19] INFO  [BROOKLYN/worker] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 04:24:36] TRACE [BROOKLYN/sync] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 04:27:53] DEBUG [BROOKLYN/kernel] garbage collector freed 412 pages
+[2026-10-08 04:30:10] AUDIT [BROOKLYN/cache] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 04:33:27] TRACE [BROOKLYN/net] checksum mismatch on chunk 251 -> fallback 4e4f4f4220446f6e
+[2026-10-08 04:36:44] INFO  [BROOKLYN/net] skipping deprecated legacy hook
+[2026-10-08 04:39:01] INFO  [BROOKLYN/cache] skipping deprecated legacy hook
+[2026-10-08 04:42:18] AUDIT [BROOKLYN/auth] skipping deprecated legacy hook
+[2026-10-08 04:45:35] WARN  [BROOKLYN/cache] checksum mismatch on chunk 251 -> fallback 4e4f4f4220446f6e
+[2026-10-08 04:48:52] DEBUG [BROOKLYN/cache] checksum mismatch on chunk 251 -> fallback 4e4f4f4220446f6e
+[2026-10-08 04:51:09] INFO  [BROOKLYN/daemon] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 04:54:26] DEBUG [BROOKLYN/daemon] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 04:57:43] TRACE [BROOKLYN/net] decoy_blob=469121adbee6af9db55b [CRC_FAIL]
+[2026-10-08 05:00:00] DEBUG [BROOKLYN/worker] skipping deprecated legacy hook
+[2026-10-08 05:03:17] WARN  [BROOKLYN/worker] garbage collector freed 412 pages
+[2026-10-08 05:06:34] TRACE [BROOKLYN/net] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 05:09:51] TRACE [BROOKLYN/net] decoy_blob=469121adbee6af9db55b [CRC_FAIL]
+[2026-10-08 05:12:08] INFO  [BROOKLYN/kernel] rotated ephemeral session salt
+[2026-10-08 05:15:25] WARN  [BROOKLYN/sync] checksum mismatch on chunk 251 -> fallback 4e4f4f4220446f6e
+[2026-10-08 05:18:42] AUDIT [BROOKLYN/kernel] skipping deprecated legacy hook
+[2026-10-08 05:21:59] DEBUG [BROOKLYN/kernel] skipping deprecated legacy hook
+[2026-10-08 05:24:16] INFO  [BROOKLYN/daemon] garbage collector freed 412 pages
+[2026-10-08 05:27:33] AUDIT [BROOKLYN/kernel] heartbeat ack latency=14ms
+[2026-10-08 05:30:50] TRACE [BROOKLYN/cron] heartbeat ack latency=14ms
+[2026-10-08 05:33:07] TRACE [BROOKLYN/net] skipping deprecated legacy hook
+[2026-10-08 06:36:24] TRACE [BROOKLYN/net] garbage collector freed 412 pages
+[2026-10-08 06:39:41] WARN  [BROOKLYN/auth] garbage collector freed 412 pages
+[2026-10-08 06:42:58] DEBUG [BROOKLYN/daemon] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 06:45:15] WARN  [BROOKLYN/daemon] checksum mismatch on chunk 251 -> fallback 4e4f4f4220446f6e
+[2026-10-08 06:48:32] AUDIT [BROOKLYN/cache] garbage collector freed 412 pages
+[2026-10-08 06:51:49] AUDIT [BROOKLYN/net] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 06:54:06] INFO  [BROOKLYN/kernel] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 06:57:23] AUDIT [BROOKLYN/net] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 06:00:40] AUDIT [BROOKLYN/cache] heartbeat ack latency=14ms
+[2026-10-08 06:03:57] DEBUG [BROOKLYN/sync] decoy_blob=469121adbee6af9db55b [CRC_FAIL]
+[2026-10-08 06:06:14] AUDIT [BROOKLYN/net] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 06:09:31] TRACE [BROOKLYN/sync] heartbeat ack latency=14ms
+[2026-10-08 07:12:48] AUDIT [BROOKLYN/kernel] decoy_blob=469121adbee6af9db55b [CRC_FAIL]
+[2026-10-08 07:15:05] WARN  [BROOKLYN/daemon] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 07:18:22] WARN  [BROOKLYN/cron] checksum mismatch on chunk 251 -> fallback 4e4f4f4220446f6e
+[2026-10-08 07:21:39] TRACE [BROOKLYN/daemon] decoy_blob=469121adbee6af9db55b [CRC_FAIL]
+[2026-10-08 07:24:56] INFO  [BROOKLYN/sync] skipping deprecated legacy hook
+[2026-10-08 07:27:13] DEBUG [BROOKLYN/worker] heartbeat ack latency=14ms
+[2026-10-08 07:30:30] INFO  [BROOKLYN/cache] heartbeat ack latency=14ms
+[2026-10-08 07:33:47] WARN  [BROOKLYN/sync] heartbeat ack latency=14ms
+[2026-10-08 07:36:04] DEBUG [BROOKLYN/net] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 07:39:21] TRACE [BROOKLYN/net] decoy_blob=469121adbee6af9db55b [CRC_FAIL]
+[2026-10-08 07:42:38] WARN  [BROOKLYN/auth] heartbeat ack latency=14ms
+[2026-10-08 07:45:55] INFO  [BROOKLYN/cache] heartbeat ack latency=14ms
+[2026-10-08 08:48:12] TRACE [BROOKLYN/cron] rotated ephemeral session salt
+[2026-10-08 08:51:29] TRACE [BROOKLYN/kernel] heartbeat ack latency=14ms
+[2026-10-08 08:54:46] TRACE [BROOKLYN/worker] rotated ephemeral session salt
+[2026-10-08 08:57:03] WARN  [BROOKLYN/cache] checksum mismatch on chunk 251 -> fallback 4e4f4f4220446f6e
+[2026-10-08 08:00:20] DEBUG [BROOKLYN/cache] rotated ephemeral session salt
+[2026-10-08 08:03:37] DEBUG [BROOKLYN/auth] rotated ephemeral session salt
+[2026-10-08 08:06:54] DEBUG [BROOKLYN/cron] checksum mismatch on chunk 251 -> fallback 4e4f4f4220446f6e
+[2026-10-08 08:09:11] TRACE [BROOKLYN/worker] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 08:12:28] DEBUG [BROOKLYN/cron] rotated ephemeral session salt
+[2026-10-08 08:15:45] DEBUG [BROOKLYN/cache] rotated ephemeral session salt
+[2026-10-08 08:18:02] AUDIT [BROOKLYN/cron] skipping deprecated legacy hook
+[2026-10-08 08:21:19] WARN  [BROOKLYN/auth] heartbeat ack latency=14ms
+[2026-10-08 09:24:36] WARN  [BROOKLYN/worker] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 09:27:53] INFO  [BROOKLYN/daemon] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 09:30:10] DEBUG [BROOKLYN/kernel] decoy_blob=469121adbee6af9db55b [CRC_FAIL]
+[2026-10-08 09:33:27] TRACE [BROOKLYN/auth] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 09:36:44] INFO  [BROOKLYN/auth] skipping deprecated legacy hook
+[2026-10-08 09:39:01] WARN  [BROOKLYN/sync] heartbeat ack latency=14ms
+[2026-10-08 09:42:18] AUDIT [BROOKLYN/auth] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 09:45:35] DEBUG [BROOKLYN/cron] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 09:48:52] DEBUG [BROOKLYN/auth] skipping deprecated legacy hook
+[2026-10-08 09:51:09] WARN  [BROOKLYN/worker] checksum mismatch on chunk 251 -> fallback 4e4f4f4220446f6e
+[2026-10-08 09:54:26] AUDIT [BROOKLYN/worker] skipping deprecated legacy hook
+[2026-10-08 09:57:43] DEBUG [BROOKLYN/auth] checksum mismatch on chunk 251 -> fallback 4e4f4f4220446f6e
+[2026-10-08 10:00:00] INFO  [BROOKLYN/kernel] rotated ephemeral session salt
+[2026-10-08 10:03:17] AUDIT [BROOKLYN/cron] garbage collector freed 412 pages
+[2026-10-08 10:06:34] INFO  [BROOKLYN/worker] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 10:09:51] DEBUG [BROOKLYN/worker] garbage collector freed 412 pages
+[2026-10-08 10:12:08] DEBUG [BROOKLYN/sync] skipping deprecated legacy hook
+[2026-10-08 10:15:25] WARN  [BROOKLYN/auth] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 10:18:42] WARN  [BROOKLYN/daemon] decoy_blob=469121adbee6af9db55b [CRC_FAIL]
+[2026-10-08 10:21:59] TRACE [BROOKLYN/worker] rotated ephemeral session salt
+[2026-10-08 10:24:16] AUDIT [BROOKLYN/cache] garbage collector freed 412 pages
+[2026-10-08 10:27:33] TRACE [BROOKLYN/net] decoy_blob=469121adbee6af9db55b [CRC_FAIL]
+[2026-10-08 10:30:50] INFO  [BROOKLYN/cron] checksum mismatch on chunk 251 -> fallback 4e4f4f4220446f6e
+[2026-10-08 10:33:07] INFO  [BROOKLYN/cron] rotated ephemeral session salt
+[2026-10-08 11:36:24] TRACE [BROOKLYN/kernel] checksum mismatch on chunk 251 -> fallback 4e4f4f4220446f6e
+[2026-10-08 11:39:41] AUDIT [BROOKLYN/net] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 11:42:58] AUDIT [BROOKLYN/auth] skipping deprecated legacy hook
+[2026-10-08 11:45:15] AUDIT [BROOKLYN/auth] rotated ephemeral session salt
+[2026-10-08 11:48:32] INFO  [BROOKLYN/sync] skipping deprecated legacy hook
+[2026-10-08 11:51:49] TRACE [BROOKLYN/daemon] heartbeat ack latency=14ms
+[2026-10-08 11:54:06] WARN  [BROOKLYN/cron] checksum mismatch on chunk 251 -> fallback 4e4f4f4220446f6e
+[2026-10-08 11:57:23] DEBUG [BROOKLYN/daemon] skipping deprecated legacy hook
+[2026-10-08 11:00:40] TRACE [BROOKLYN/sync] decoy_blob=469121adbee6af9db55b [CRC_FAIL]
+[2026-10-08 11:03:57] INFO  [BROOKLYN/cache] skipping deprecated legacy hook
+[2026-10-08 11:06:14] WARN  [BROOKLYN/daemon] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 11:09:31] DEBUG [BROOKLYN/sync] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 12:12:48] TRACE [BROOKLYN/daemon] skipping deprecated legacy hook
+[2026-10-08 12:15:05] AUDIT [BROOKLYN/net] garbage collector freed 412 pages
+[2026-10-08 12:18:22] AUDIT [BROOKLYN/sync] heartbeat ack latency=14ms
+[2026-10-08 12:21:39] AUDIT [BROOKLYN/cron] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 12:24:56] DEBUG [BROOKLYN/net] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 12:27:13] WARN  [BROOKLYN/kernel] skipping deprecated legacy hook
+[2026-10-08 12:30:30] INFO  [BROOKLYN/auth] heartbeat ack latency=14ms
+[2026-10-08 12:33:47] DEBUG [BROOKLYN/net] rotated ephemeral session salt
+[2026-10-08 12:36:04] DEBUG [BROOKLYN/cron] decoy_blob=469121adbee6af9db55b [CRC_FAIL]
+[2026-10-08 12:39:21] AUDIT [BROOKLYN/cache] skipping deprecated legacy hook
+[2026-10-08 12:42:38] WARN  [BROOKLYN/daemon] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 12:45:55] DEBUG [BROOKLYN/net] heartbeat ack latency=14ms
+[2026-10-08 13:48:12] AUDIT [BROOKLYN/cron] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 13:51:29] AUDIT [BROOKLYN/kernel] checksum mismatch on chunk 251 -> fallback 4e4f4f4220446f6e
+[2026-10-08 13:54:46] TRACE [BROOKLYN/sync] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 13:57:03] INFO  [BROOKLYN/cron] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
